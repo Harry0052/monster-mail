@@ -1,0 +1,16 @@
+{
+	"_comment": "MonsterAbilityData. Six species. An ability lets a monster cross one kind of ground: fly - canyons, swim - rivers, tunnel - hills. Every monster walks roads. Starters are on the crew from the first day; the others are recruited with stamps.",
+	"abilities": [
+		{"id": "fly", "name": "Fly", "crosses": "canyon", "does": "flies over canyons"},
+		{"id": "swim", "name": "Swim", "crosses": "river", "does": "swims across rivers"},
+		{"id": "tunnel", "name": "Tunnel", "crosses": "hill", "does": "tunnels through hills"}
+	],
+	"species": [
+		{"id": "flit", "name": "Flit", "abilities": ["fly"], "speed": 1.2, "starter": true, "cost": 0, "blurb": "All wings and enthusiasm. Delivers first, reads the address later."},
+		{"id": "paddle", "name": "Paddle", "abilities": ["swim"], "speed": 1.0, "starter": true, "cost": 0, "blurb": "Keeps every parcel dry on its head. Nobody knows how."},
+		{"id": "burrow", "name": "Burrow", "abilities": ["tunnel"], "speed": 0.9, "starter": true, "cost": 0, "blurb": "Slow, steady, and never once lost underground."},
+		{"id": "skimmer", "name": "Skimmer", "abilities": ["fly", "swim"], "speed": 1.1, "starter": false, "cost": 20, "blurb": "Half dragonfly, half duck. Lands on water for the fun of it."},
+		{"id": "mudskip", "name": "Mudskip", "abilities": ["swim", "tunnel"], "speed": 1.0, "starter": false, "cost": 28, "blurb": "Happiest where the river meets the mud."},
+		{"id": "drillbat", "name": "Drillbat", "abilities": ["tunnel", "fly"], "speed": 1.2, "starter": false, "cost": 36, "blurb": "Flies by night and digs by day. Sleeps during deliveries if you let it."}
+	]
+}

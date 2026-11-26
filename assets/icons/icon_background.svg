@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <!-- Adaptive icon background: parchment with dotted post routes. Original artwork. -->
+  <rect width="1024" height="1024" fill="#E8CF9E"/>
+  <g fill="none" stroke="#D4B67C" stroke-width="10" stroke-dasharray="26 22" stroke-linecap="round">
+    <path d="M -40 860 Q 260 760 512 880 T 1064 820"/>
+    <path d="M -40 180 Q 300 260 560 150 T 1064 200"/>
+  </g>
+  <g fill="#F3E4BF"><circle cx="150" cy="330" r="70"/><circle cx="880" cy="640" r="90"/><circle cx="830" cy="140" r="46"/><circle cx="170" cy="700" r="50"/></g>
+</svg>

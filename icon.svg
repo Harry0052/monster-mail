@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <!-- Monster Mail icon: a winged purple post monster carrying a parcel. Original artwork. -->
+  <rect width="1024" height="1024" fill="#E8CF9E"/>
+  <g fill="none" stroke="#D4B67C" stroke-width="10" stroke-dasharray="26 22" stroke-linecap="round">
+    <path d="M -40 860 Q 260 760 512 880 T 1064 820"/>
+    <path d="M -40 180 Q 300 260 560 150 T 1064 200"/>
+  </g>
+  <g fill="#F3E4BF"><circle cx="150" cy="330" r="70"/><circle cx="880" cy="640" r="90"/><circle cx="830" cy="140" r="46"/><circle cx="170" cy="700" r="50"/></g>
+  <g transform="translate(512 512) scale(1.12) translate(-512 -520)">
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <!-- wings -->
+    <path d="M 330 470 Q 170 330 110 450 Q 170 440 190 500 Q 240 470 270 540 Q 300 500 350 560 Z" fill="#60BFB0" stroke="#2E2552" stroke-width="18"/>
+    <path d="M 694 470 Q 854 330 914 450 Q 854 440 834 500 Q 784 470 754 540 Q 724 500 674 560 Z" fill="#60BFB0" stroke="#2E2552" stroke-width="18"/>
+    <!-- ears -->
+    <path d="M 372 330 L 340 190 L 460 280 Z" fill="#5846A7" stroke="#2E2552" stroke-width="18"/>
+    <path d="M 652 330 L 684 190 L 564 280 Z" fill="#5846A7" stroke="#2E2552" stroke-width="18"/>
+    <!-- body -->
+    <ellipse cx="512" cy="500" rx="232" ry="240" fill="#5846A7" stroke="#2E2552" stroke-width="20"/>
+    <ellipse cx="512" cy="590" rx="150" ry="120" fill="#D9D2F2"/>
+    <!-- eyes -->
+    <circle cx="430" cy="430" r="58" fill="#FBF3DF" stroke="#2E2552" stroke-width="14"/>
+    <circle cx="594" cy="430" r="58" fill="#FBF3DF" stroke="#2E2552" stroke-width="14"/>
+    <circle cx="442" cy="440" r="26" fill="#2E2552"/>
+    <circle cx="606" cy="440" r="26" fill="#2E2552"/>
+    <circle cx="452" cy="428" r="9" fill="#FFFFFF"/>
+    <circle cx="616" cy="428" r="9" fill="#FFFFFF"/>
+    <!-- smile and tooth -->
+    <path d="M 440 520 Q 512 590 584 520" fill="none" stroke="#2E2552" stroke-width="16"/>
+    <path d="M 490 548 L 506 584 L 524 552 Z" fill="#FBF3DF" stroke="#2E2552" stroke-width="8"/>
+    <!-- parcel -->
+    <g transform="rotate(-6 512 730)">
+      <rect x="372" y="640" width="280" height="190" rx="18" fill="#F47C66" stroke="#2E2552" stroke-width="18"/>
+      <rect x="490" y="640" width="44" height="190" fill="#FBF3DF"/>
+      <rect x="372" y="712" width="280" height="40" fill="#FBF3DF"/>
+      <rect x="372" y="640" width="280" height="190" rx="18" fill="none" stroke="#2E2552" stroke-width="18"/>
+      <rect x="560" y="660" width="70" height="46" rx="6" fill="#F2B33D" stroke="#2E2552" stroke-width="8"/>
+    </g>
+    <!-- paws on the parcel -->
+    <ellipse cx="368" cy="690" rx="44" ry="36" fill="#5846A7" stroke="#2E2552" stroke-width="16"/>
+    <ellipse cx="656" cy="664" rx="44" ry="36" fill="#5846A7" stroke="#2E2552" stroke-width="16"/>
+  </g>
+  </g>
+</svg>

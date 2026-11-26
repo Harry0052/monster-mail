@@ -1,0 +1,53 @@
+{
+	"title": "Monster Mail",
+	"sweeps": [
+		{"label": "With the three starters only, per parcel", "file": "docs/delivery_report.txt", "prefixes": ["  starters:"], "ok_pattern": "swift possible: yes; lost stamp possible: yes"},
+		{"label": "Stamps to earn against stamps to spend", "file": "docs/delivery_report.txt", "prefixes": ["STAMPS:"], "ok_pattern": "to be earned in all"},
+		{"label": "Delivery sweep result", "file": "docs/delivery_report.txt", "prefixes": ["RESULT:"], "ok_pattern": "every parcel can be delivered with the starters alone, and every star can be earned"}
+	],
+	"blueprint": [
+		{"id": "T01", "text": "Illegal crew cannot start.",
+			"tests": ["test_delivery.gd::test_t01_an_illegal_crew_cannot_start", "test_flow.gd::test_full_screen_flow_and_state_machine"],
+			"bot": ["START with an empty slot does not start", "no attempt was counted", "a second carrier alone cannot start", "dropping Paddle on the first slot swaps them, never one monster twice"]},
+		{"id": "T02", "text": "Delivery outcomes depend on visible route constraints.",
+			"tests": ["test_delivery.gd::test_t02_outcomes_depend_only_on_what_the_route_shows", "test_delivery.gd::test_t02_when_the_choice_at_the_fork_is_made_does_not_matter", "test_delivery.gd::test_every_parcel_can_be_delivered_with_the_starters"],
+			"bot": ["the result is STOPPED", "Flit delivers the letter", "Paddle swims the short cut and delivers both parcels"]},
+		{"id": "T03", "text": "Failure explains blocked segment.",
+			"tests": ["test_delivery.gd::test_t03_a_failure_names_the_ground_that_stopped_the_carrier"],
+			"bot": ["it names who, where, and what was needed", "the parcel is kept"]},
+		{"id": "T04", "text": "Reward granted once.",
+			"tests": ["test_progress.gd::test_t04_a_reward_is_granted_once", "test_flow.gd::test_full_screen_flow_and_state_machine"],
+			"bot": ["and pays only that star", "delivering it again pays nothing more", "and says so: Nothing new"]},
+		{"id": "T05", "text": "Aborted mission does not duplicate currency.",
+			"tests": ["test_progress.gd::test_t05_an_aborted_delivery_pays_nothing_and_duplicates_nothing", "test_flow.gd::test_full_screen_flow_and_state_machine"],
+			"bot": ["calling the carrier back pays nothing", "back on the map: nothing paid, nothing delivered (save file)", "both attempts were counted"]},
+		{"id": "T06", "text": "Crew persists between sessions.",
+			"tests": ["test_progress.gd::test_t06_the_crew_persists_between_sessions", "test_flow.gd::test_full_screen_flow_and_state_machine"],
+			"bot": ["Skimmer joins for 20 stamps", "the crew and the wallet are in the save file"]}
+	],
+	"matrix": [
+		{"case": "Cold start", "tests": ["test_flow.gd::test_full_screen_flow_and_state_machine"], "bot": ["a new player is offered PLAY", "a new crew of three and no stamps"]},
+		{"case": "First tutorial", "bot": ["the first delivery is guided", "the guide points at the monster to drag", "all of it is in the save file", "the guide is not repeated"]},
+		{"case": "Interruption / phone call", "how": "Simulated: the OS 'application paused' notification is sent during a delivery. A real call needs a device.", "bot": ["backgrounding the app pauses the delivery"]},
+		{"case": "App background then resume", "bot": ["backgrounding the app pauses the delivery", "save is flushed on background", "the delivery clock stops while paused", "and runs again after Resume"], "tests": ["test_kit.gd::test_flush_saves_every_change_even_without_commit", "test_flow.gd::test_full_screen_flow_and_state_machine"]},
+		{"case": "Rapid double tapping", "how": "A finished delivery is paid through its attempt id, so finishing or showing it twice pays once; START is ignored once the screen is leaving; random presses are part of the soak.", "tests": ["test_progress.gd::test_t04_a_reward_is_granted_once", "test_progress.gd::test_random_play_keeps_the_wallet_honest", "test_flow.gd::test_full_screen_flow_and_state_machine"], "bot": ["delivering it again pays nothing more"], "soak": true},
+		{"case": "Swipe off-screen", "how": "A card dragged away from the slots and released elsewhere changes nothing; the soak drags touches past the edges of the screen.", "soak": true},
+		{"case": "Orientation / aspect mismatch", "how": "Portrait is locked in the project settings; layouts are checked from 9:16 phones to a 3:4 tablet. Rotating a real device is in the manual plan.", "sizes": 4},
+		{"case": "30 fps vs 60 fps", "how": "The delivery is stepped at a fixed 1/60 s whatever the frame rate; the same crew at 30 and 60 fps must give the same delivery.", "tests": ["test_delivery.gd::test_30_fps_and_60_fps_give_the_same_delivery"]},
+		{"case": "Mute and reduced motion", "tests": ["test_kit.gd::test_music_and_sound_volumes_are_independent_and_can_mute", "test_kit.gd::test_reduce_motion_switch_disables_slow_motion"], "bot": ["reduce-motion toggle switches on", "dragging the SFX slider lowers the volume"]},
+		{"case": "No connectivity", "how": "No script uses a network API and the Android export requests no network permission; every check here ran offline.", "tests": ["test_kit.gd::test_game_needs_no_network"]},
+		{"case": "Invalid save file", "tests": ["test_save_store.gd::test_corrupt_main_file_recovers_from_backup", "test_save_store.gd::test_unreadable_save_resets_to_defaults_without_crashing", "test_save_store.gd::test_invalid_fields_are_repaired_field_by_field", "test_progress.gd::test_bad_save_data_is_repaired"]},
+		{"case": "Full replay / reset", "how": "Reset progress (Settings) starts a new round with the three starters and keeps the settings.", "tests": ["test_kit.gd::test_reset_progress_clears_progress_but_keeps_settings", "test_flow.gd::test_full_screen_flow_and_state_machine"]},
+		{"case": "Completion twice in one frame", "how": "A delivery is finished (and paid) twice in a row: the second time finds nothing left to give. Recruiting and training twice are refused or charged once each.", "tests": ["test_progress.gd::test_t04_a_reward_is_granted_once", "test_progress.gd::test_recruiting_and_training_cost_stamps_once", "test_flow.gd::test_full_screen_flow_and_state_machine"]},
+		{"case": "Launch on small screen", "bot_label": "360x640"},
+		{"case": "Larger text", "large_text": true, "tests": ["test_kit.gd::test_larger_text_scales_fonts"]},
+		{"case": "No way to get stuck", "how": "Extra to the blueprint's list: every parcel can be delivered with the three starters, so no purchase is ever needed, and a failed delivery keeps the parcel.", "tests": ["test_delivery.gd::test_every_parcel_can_be_delivered_with_the_starters", "test_progress.gd::test_nobody_has_to_grind"], "bot": ["the parcel is kept"]}
+	],
+	"not_tested": [
+		"Play on a physical phone or tablet: how dragging a monster card feels under a real thumb, whether there is enough time to press the fork buttons, real frame rate, heat and battery, real notches. The play-throughs use scripted touches on a software renderer.",
+		"Sound by ear. Levels, lengths and the loop seam were checked numerically only.",
+		"iOS export (needs macOS and Xcode) and release-signed Android builds.",
+		"The web build was exported but not opened in a browser for this report.",
+		"Device rotation, incoming calls and low-memory kills on real hardware (the app-pause path was simulated)."
+	]
+}

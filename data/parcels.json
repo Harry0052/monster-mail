@@ -1,0 +1,140 @@
+{
+ "_comment": "DeliveryMission. Six hand-authored parcels, two to a route. 'stops' are the nodes where something is delivered, in order (the last one ends the delivery); 'relay' is the node where the parcel changes hands when two monsters are sent ('' = one carrier only, one slot). 'fork' is true when the route carries on past the fork, so there is a branch to choose. 'bonus' is the lost stamp on the way: the edge it lies on and how far along it (in tiles). A delivery is on time within 'limit' seconds and swift within 'par'. The first three are the tutorial deliveries; the rest open with the branch office.",
+ "parcels": [
+  {
+   "id": "p1",
+   "route": "canyon_lane",
+   "title": "A letter for Granny Moss",
+   "sticker": "letter",
+   "recipient": "Granny Moss",
+   "house": 1,
+   "stops": [
+    "relay"
+   ],
+   "relay": "",
+   "fork": false,
+   "bonus": {
+    "edge": "lane",
+    "along": 0.5
+   },
+   "limit": 9.0,
+   "par": 5.5,
+   "tutorial": true,
+   "request": "Granny Moss lives across the canyon. Her letter has waited long enough.",
+   "story": "Granny Moss reads every letter three times: once for the news, once for the spelling, and once out loud to her cabbages."
+  },
+  {
+   "id": "p2",
+   "route": "pond_road",
+   "title": "Seeds for the Pond House",
+   "sticker": "seeds",
+   "recipient": "Old Ferrin",
+   "house": 1,
+   "stops": [
+    "relay"
+   ],
+   "relay": "",
+   "fork": false,
+   "bonus": {
+    "edge": "lane",
+    "along": 0.5
+   },
+   "limit": 10.0,
+   "par": 7.0,
+   "tutorial": true,
+   "request": "The Pond House is on the far bank, and the river has no bridge.",
+   "story": "Old Ferrin plants a row for himself, a row for the ducks, and a row for whoever brings the seeds."
+  },
+  {
+   "id": "p3",
+   "route": "burrow_hill",
+   "title": "A lantern for the Hill Burrow",
+   "sticker": "lantern",
+   "recipient": "The Pebble twins",
+   "house": 1,
+   "stops": [
+    "relay"
+   ],
+   "relay": "",
+   "fork": false,
+   "bonus": {
+    "edge": "lane",
+    "along": 0.5
+   },
+   "limit": 12.0,
+   "par": 8.5,
+   "tutorial": true,
+   "request": "The Hill Burrow is on the other side of the hill. The only way is through.",
+   "story": "The Pebble twins wanted a lantern so they could read under the hill. They are still arguing about who holds it."
+  },
+  {
+   "id": "p4",
+   "route": "canyon_lane",
+   "title": "A cake for the Clocktower",
+   "sticker": "cake",
+   "recipient": "Tock the clockmaker",
+   "house": 2,
+   "stops": [
+    "end"
+   ],
+   "relay": "relay",
+   "fork": true,
+   "bonus": {
+    "edge": "long",
+    "along": 4.5
+   },
+   "limit": 18.0,
+   "par": 13.0,
+   "tutorial": false,
+   "request": "Past the canyon the road splits: through the hill is quick, round it is long. The cake must not be late.",
+   "story": "Tock the clockmaker eats one slice on the hour, every hour, and says that is how he keeps the tower on time.",
+   "card": "Tock the clockmaker"
+  },
+  {
+   "id": "p5",
+   "route": "pond_road",
+   "title": "A kite for the Windmill",
+   "sticker": "kite",
+   "recipient": "Miller Bree",
+   "house": 2,
+   "stops": [
+    "end"
+   ],
+   "relay": "relay",
+   "fork": true,
+   "bonus": {
+    "edge": "long",
+    "along": 4.5
+   },
+   "limit": 19.0,
+   "par": 12.5,
+   "tutorial": false,
+   "request": "Over the river, then either a hop across the canyon or the long way round by road.",
+   "story": "Miller Bree flies the kite from the top sail. On a good day you can see it from the post office."
+  },
+  {
+   "id": "p6",
+   "route": "burrow_hill",
+   "title": "Two parcels for Burrow Hill",
+   "sticker": "bundle",
+   "recipient": "The Pebble twins and Captain Reed",
+   "house": 2,
+   "stops": [
+    "relay",
+    "end"
+   ],
+   "relay": "relay",
+   "fork": true,
+   "bonus": {
+    "edge": "long",
+    "along": 4.5
+   },
+   "limit": 23.0,
+   "par": 16.5,
+   "tutorial": false,
+   "request": "Two stops in one trip: the Hill Burrow first, then on to the Ferry Cabin beyond the river.",
+   "story": "Captain Reed has not sailed in years, but he still signs for every parcel with an anchor.",
+   "card": "The twins and Captain Reed"
+  }
+ ]
+}

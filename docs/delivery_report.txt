@@ -1,0 +1,92 @@
+Monster Mail delivery sweep. Times in seconds. A crew is listed lead first; 'short' and 'long' are the two ways at the fork.
+
+PARCEL p1 "A letter for Granny Moss" on Canyon Lane: limit 9.0, swift within 5.5, 1 slot.
+  starters: 1 of 3 crew-and-way choices deliver; swift possible: yes; lost stamp possible: yes; best: Flit, long: delivered in 4.1, swift, lost stamp
+  whole roster: best Flit, long: delivered in 4.1, swift, lost stamp
+  whole roster, fully trained: best Flit, long: delivered in 3.1, swift, lost stamp; swift and lost stamp in one trip: yes
+    Flit, long: delivered in 4.1, swift, lost stamp
+    Paddle, long: blocked at the canyon after 1.0
+    Burrow, long: blocked at the canyon after 1.1
+PARCEL p2 "Seeds for the Pond House" on Pond Road: limit 10.0, swift within 7.0, 1 slot.
+  starters: 1 of 3 crew-and-way choices deliver; swift possible: yes; lost stamp possible: yes; best: Paddle, long: delivered in 5.9, swift, lost stamp
+  whole roster: best Skimmer, long: delivered in 5.5, swift, lost stamp
+  whole roster, fully trained: best Skimmer, long: delivered in 4.2, swift, lost stamp; swift and lost stamp in one trip: yes
+    Paddle, long: delivered in 5.9, swift, lost stamp
+    Flit, long: blocked at the river after 0.8
+    Burrow, long: blocked at the river after 1.1
+PARCEL p3 "A lantern for the Hill Burrow" on Burrow Hill: limit 12.0, swift within 8.5, 1 slot.
+  starters: 1 of 3 crew-and-way choices deliver; swift possible: yes; lost stamp possible: yes; best: Burrow, long: delivered in 7.0, swift, lost stamp
+  whole roster: best Drillbat, long: delivered in 5.4, swift, lost stamp
+  whole roster, fully trained: best Drillbat, long: delivered in 4.1, swift, lost stamp; swift and lost stamp in one trip: yes
+    Burrow, long: delivered in 7.0, swift, lost stamp
+    Flit, long: blocked at the hill after 0.8
+    Paddle, long: blocked at the hill after 1.0
+PARCEL p4 "A cake for the Clocktower" on Canyon Lane: limit 18.0, swift within 13.0, 2 slots, fork.
+  starters: 3 of 18 crew-and-way choices deliver; swift possible: yes; lost stamp possible: yes; best: Flit + Burrow, short: delivered in 12.4, swift
+  whole roster: best Drillbat, short: delivered in 9.7, swift
+  whole roster, fully trained: best Flit, long: delivered in 10.5, swift, lost stamp; swift and lost stamp in one trip: yes
+    Flit + Burrow, short: delivered in 12.4, swift
+    Flit, long: delivered in 14.1, lost stamp
+    Flit + Paddle, long: delivered in 16.9, lost stamp
+    Paddle, long: blocked at the canyon after 1.0
+    Paddle, short: blocked at the canyon after 1.0
+    Paddle + Burrow, short: blocked at the canyon after 1.0
+    Paddle + Flit, long: blocked at the canyon after 1.0
+    Paddle + Flit, short: blocked at the canyon after 1.0
+    Paddle + Burrow, long: blocked at the canyon after 1.0
+    Burrow + Paddle, short: blocked at the canyon after 1.1
+    Burrow + Paddle, long: blocked at the canyon after 1.1
+    Burrow + Flit, short: blocked at the canyon after 1.1
+    Burrow + Flit, long: blocked at the canyon after 1.1
+    Burrow, short: blocked at the canyon after 1.1
+    Burrow, long: blocked at the canyon after 1.1
+    Flit, short: blocked at the hill after 4.3
+    Flit + Paddle, short: blocked at the hill after 5.3
+    Flit + Burrow, long: late
+PARCEL p5 "A kite for the Windmill" on Pond Road: limit 19.0, swift within 12.5, 2 slots, fork.
+  starters: 3 of 18 crew-and-way choices deliver; swift possible: yes; lost stamp possible: yes; best: Paddle + Flit, short: delivered in 11.0, swift
+  whole roster: best Skimmer, short: delivered in 10.2, swift
+  whole roster, fully trained: best Skimmer, long: delivered in 12.3, swift, lost stamp; swift and lost stamp in one trip: yes
+    Paddle + Flit, short: delivered in 11.0, swift
+    Paddle + Flit, long: delivered in 16.7, lost stamp
+    Paddle, long: delivered in 17.9, lost stamp
+    Flit + Burrow, short: blocked at the river after 0.8
+    Flit + Burrow, long: blocked at the river after 0.8
+    Flit + Paddle, short: blocked at the river after 0.8
+    Flit + Paddle, long: blocked at the river after 0.8
+    Flit, short: blocked at the river after 0.8
+    Flit, long: blocked at the river after 0.8
+    Burrow, short: blocked at the river after 1.1
+    Burrow, long: blocked at the river after 1.1
+    Burrow + Flit, long: blocked at the river after 1.1
+    Burrow + Flit, short: blocked at the river after 1.1
+    Burrow + Paddle, long: blocked at the river after 1.1
+    Burrow + Paddle, short: blocked at the river after 1.1
+    Paddle, short: blocked at the canyon after 6.3
+    Paddle + Burrow, short: blocked at the canyon after 7.2
+    Paddle + Burrow, long: late
+PARCEL p6 "Two parcels for Burrow Hill" on Burrow Hill: limit 23.0, swift within 16.5, 2 slots, fork.
+  starters: 4 of 18 crew-and-way choices deliver; swift possible: yes; lost stamp possible: yes; best: Burrow + Paddle, short: delivered in 14.7, swift
+  whole roster: best Drillbat, long: delivered in 16.0, swift, lost stamp
+  whole roster, fully trained: best Drillbat, long: delivered in 12.1, swift, lost stamp; swift and lost stamp in one trip: yes
+    Burrow + Paddle, short: delivered in 14.7, swift
+    Burrow + Flit, long: delivered in 18.4, lost stamp
+    Burrow + Paddle, long: delivered in 20.4, lost stamp
+    Burrow, long: delivered in 21.0, lost stamp
+    Flit + Burrow, short: blocked at the hill after 0.8
+    Flit + Burrow, long: blocked at the hill after 0.8
+    Flit + Paddle, short: blocked at the hill after 0.8
+    Flit + Paddle, long: blocked at the hill after 0.8
+    Flit, short: blocked at the hill after 0.8
+    Flit, long: blocked at the hill after 0.8
+    Paddle, short: blocked at the hill after 1.0
+    Paddle + Flit, long: blocked at the hill after 1.0
+    Paddle + Flit, short: blocked at the hill after 1.0
+    Paddle + Burrow, long: blocked at the hill after 1.0
+    Paddle + Burrow, short: blocked at the hill after 1.0
+    Paddle, long: blocked at the hill after 1.0
+    Burrow, short: blocked at the river after 8.1
+    Burrow + Flit, short: blocked at the river after 8.6
+
+STAMPS: 108 to be earned in all (first deliveries and stars); recruiting all three other species costs 84.
+RESULT: every parcel can be delivered with the starters alone, and every star can be earned (531 deliveries simulated)

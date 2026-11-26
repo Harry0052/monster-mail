@@ -1,0 +1,557 @@
+{
+ "_comment": "RouteGraph. Three routes on a 7 x 7 isometric grid (x runs down-right, y down-left, [0,0] is the far corner). All three have the same shape: from the post office across a first obstacle to the first house (where a parcel can change hands), then a fork - a short way through a second obstacle or the long way round by road, where a lost stamp lies - and on to the second house. 'points' are the grid corners an edge passes through; its length is the distance along them. What kind of ground an edge is, is what the player sees drawn on it.",
+ "routes": [
+  {
+   "id": "canyon_lane",
+   "name": "Canyon Lane",
+   "obstacles": [
+    "canyon",
+    "hill"
+   ],
+   "office": [
+    6,
+    6
+   ],
+   "house1": {
+    "at": [
+     2,
+     5
+    ],
+    "door": "relay"
+   },
+   "house2": {
+    "at": [
+     4,
+     -1
+    ],
+    "door": "end"
+   },
+   "nodes": {
+    "office": [
+     6,
+     6
+    ],
+    "gate": [
+     6,
+     5
+    ],
+    "far": [
+     3,
+     5
+    ],
+    "relay": [
+     3,
+     4
+    ],
+    "fork": [
+     3,
+     3
+    ],
+    "join": [
+     3,
+     0
+    ],
+    "end": [
+     5,
+     0
+    ]
+   },
+   "edges": [
+    {
+     "id": "start",
+     "from": "office",
+     "to": "gate",
+     "terrain": "road",
+     "points": [
+      [
+       6,
+       6
+      ],
+      [
+       6,
+       5
+      ]
+     ]
+    },
+    {
+     "id": "first",
+     "from": "gate",
+     "to": "far",
+     "terrain": "canyon",
+     "points": [
+      [
+       6,
+       5
+      ],
+      [
+       3,
+       5
+      ]
+     ]
+    },
+    {
+     "id": "lane",
+     "from": "far",
+     "to": "relay",
+     "terrain": "road",
+     "points": [
+      [
+       3,
+       5
+      ],
+      [
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "id": "walk",
+     "from": "relay",
+     "to": "fork",
+     "terrain": "road",
+     "points": [
+      [
+       3,
+       4
+      ],
+      [
+       3,
+       3
+      ]
+     ]
+    },
+    {
+     "id": "short",
+     "from": "fork",
+     "to": "join",
+     "terrain": "hill",
+     "points": [
+      [
+       3,
+       3
+      ],
+      [
+       3,
+       0
+      ]
+     ]
+    },
+    {
+     "id": "long",
+     "from": "fork",
+     "to": "join",
+     "terrain": "road",
+     "points": [
+      [
+       3,
+       3
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       3,
+       0
+      ]
+     ]
+    },
+    {
+     "id": "last",
+     "from": "join",
+     "to": "end",
+     "terrain": "road",
+     "points": [
+      [
+       3,
+       0
+      ],
+      [
+       5,
+       0
+      ]
+     ]
+    }
+   ],
+   "post": {
+    "at": [
+     5,
+     7
+    ]
+   }
+  },
+  {
+   "id": "pond_road",
+   "name": "Pond Road",
+   "obstacles": [
+    "river",
+    "canyon"
+   ],
+   "office": [
+    6,
+    6
+   ],
+   "house1": {
+    "at": [
+     2,
+     5
+    ],
+    "door": "relay"
+   },
+   "house2": {
+    "at": [
+     4,
+     -1
+    ],
+    "door": "end"
+   },
+   "nodes": {
+    "office": [
+     6,
+     6
+    ],
+    "gate": [
+     6,
+     5
+    ],
+    "far": [
+     3,
+     5
+    ],
+    "relay": [
+     3,
+     4
+    ],
+    "fork": [
+     3,
+     3
+    ],
+    "join": [
+     3,
+     0
+    ],
+    "end": [
+     5,
+     0
+    ]
+   },
+   "edges": [
+    {
+     "id": "start",
+     "from": "office",
+     "to": "gate",
+     "terrain": "road",
+     "points": [
+      [
+       6,
+       6
+      ],
+      [
+       6,
+       5
+      ]
+     ]
+    },
+    {
+     "id": "first",
+     "from": "gate",
+     "to": "far",
+     "terrain": "river",
+     "points": [
+      [
+       6,
+       5
+      ],
+      [
+       3,
+       5
+      ]
+     ]
+    },
+    {
+     "id": "lane",
+     "from": "far",
+     "to": "relay",
+     "terrain": "road",
+     "points": [
+      [
+       3,
+       5
+      ],
+      [
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "id": "walk",
+     "from": "relay",
+     "to": "fork",
+     "terrain": "road",
+     "points": [
+      [
+       3,
+       4
+      ],
+      [
+       3,
+       3
+      ]
+     ]
+    },
+    {
+     "id": "short",
+     "from": "fork",
+     "to": "join",
+     "terrain": "canyon",
+     "points": [
+      [
+       3,
+       3
+      ],
+      [
+       3,
+       0
+      ]
+     ]
+    },
+    {
+     "id": "long",
+     "from": "fork",
+     "to": "join",
+     "terrain": "road",
+     "points": [
+      [
+       3,
+       3
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       3,
+       0
+      ]
+     ]
+    },
+    {
+     "id": "last",
+     "from": "join",
+     "to": "end",
+     "terrain": "road",
+     "points": [
+      [
+       3,
+       0
+      ],
+      [
+       5,
+       0
+      ]
+     ]
+    }
+   ],
+   "post": {
+    "at": [
+     5,
+     7
+    ]
+   }
+  },
+  {
+   "id": "burrow_hill",
+   "name": "Burrow Hill",
+   "obstacles": [
+    "hill",
+    "river"
+   ],
+   "office": [
+    6,
+    6
+   ],
+   "house1": {
+    "at": [
+     2,
+     5
+    ],
+    "door": "relay"
+   },
+   "house2": {
+    "at": [
+     4,
+     -1
+    ],
+    "door": "end"
+   },
+   "nodes": {
+    "office": [
+     6,
+     6
+    ],
+    "gate": [
+     6,
+     5
+    ],
+    "far": [
+     3,
+     5
+    ],
+    "relay": [
+     3,
+     4
+    ],
+    "fork": [
+     3,
+     3
+    ],
+    "join": [
+     3,
+     0
+    ],
+    "end": [
+     5,
+     0
+    ]
+   },
+   "edges": [
+    {
+     "id": "start",
+     "from": "office",
+     "to": "gate",
+     "terrain": "road",
+     "points": [
+      [
+       6,
+       6
+      ],
+      [
+       6,
+       5
+      ]
+     ]
+    },
+    {
+     "id": "first",
+     "from": "gate",
+     "to": "far",
+     "terrain": "hill",
+     "points": [
+      [
+       6,
+       5
+      ],
+      [
+       3,
+       5
+      ]
+     ]
+    },
+    {
+     "id": "lane",
+     "from": "far",
+     "to": "relay",
+     "terrain": "road",
+     "points": [
+      [
+       3,
+       5
+      ],
+      [
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "id": "walk",
+     "from": "relay",
+     "to": "fork",
+     "terrain": "road",
+     "points": [
+      [
+       3,
+       4
+      ],
+      [
+       3,
+       3
+      ]
+     ]
+    },
+    {
+     "id": "short",
+     "from": "fork",
+     "to": "join",
+     "terrain": "river",
+     "points": [
+      [
+       3,
+       3
+      ],
+      [
+       3,
+       0
+      ]
+     ]
+    },
+    {
+     "id": "long",
+     "from": "fork",
+     "to": "join",
+     "terrain": "road",
+     "points": [
+      [
+       3,
+       3
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       3,
+       0
+      ]
+     ]
+    },
+    {
+     "id": "last",
+     "from": "join",
+     "to": "end",
+     "terrain": "road",
+     "points": [
+      [
+       3,
+       0
+      ],
+      [
+       5,
+       0
+      ]
+     ]
+    }
+   ],
+   "post": {
+    "at": [
+     5,
+     7
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+	"_comment": "Every balance number of Monster Mail. Speeds are tiles a second; times are seconds. 'terrain' says which ability a kind of ground asks for (none: anyone can walk it) and how fast a monster with that ability crosses it compared with a road.",
+	"terrain": {
+		"road": {"needs": "", "pace": 1.0, "name": "road"},
+		"canyon": {"needs": "fly", "pace": 1.4, "name": "canyon"},
+		"river": {"needs": "swim", "pace": 0.9, "name": "river"},
+		"hill": {"needs": "tunnel", "pace": 0.8, "name": "hill"}
+	},
+	"handoff_seconds": 0.8,
+	"dropoff_seconds": 0.6,
+	"junction_window_tiles": 2.5,
+	"training": {"max_stars": 3, "costs": [6, 10, 14], "speed_per_star": 0.12},
+	"rewards": {"first_delivery": 6, "per_star": 4},
+	"branch_unlock_after": 3
+}
